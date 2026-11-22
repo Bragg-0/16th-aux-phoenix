@@ -27,6 +27,14 @@ if (isNull _listInventory) exitWith {
 	ERROR("fnc_displayLoadout: Invalid inventory list control");
 };
 
+// New config entries store [unitLoadout, extraData]; display the unit loadout only.
+if (
+    (count _loadout) == 2 &&
+    { (_loadout # 0) isEqualType [] } &&
+    { (count (_loadout # 0)) == 10 }
+) then {
+    _loadout = _loadout # 0;
+};
 // Clear the inventory list
 lbClear _listInventory;
 

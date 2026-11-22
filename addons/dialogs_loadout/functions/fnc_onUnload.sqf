@@ -39,6 +39,14 @@ if (_exitCode == 1) then {
 
 	// get the loadout selected
 	private _loadoutSelected = (configFile >> "CfgLoadouts" >> _currentLoadout >> "loadoutsInfo" >> _currentVariant >> "loadout") call BIS_fnc_getCfgData;
+	// New config entries store [unitLoadout, extraData]; setUnitLoadout needs the unit loadout only.
+	if (
+		(count _loadoutSelected) == 2 &&
+		{ (_loadoutSelected # 0) isEqualType [] } &&
+		{ (count (_loadoutSelected # 0)) == 10 }
+	) then {
+		_loadoutSelected = _loadoutSelected # 0;
+	};
 
 	// get loadout information
 	private _LoadoutName = [configFile >> "CfgLoadouts" >> _currentLoadout] call BIS_fnc_displayName;

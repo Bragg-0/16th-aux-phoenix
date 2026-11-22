@@ -2,20 +2,20 @@
 <Project name="16th_aux_phoenix (Missions)">
     <Package name="CfgLoadouts">
         <Key ID="STR_PC_Missions_AT">
-            <English>Anti-Tank</English>
-            <French>Anti-Tank</French>
+            <English>Anti-Tank Specialist</English>
+            <French>Spécialiste anti-char</French>
         </Key>
         <Key ID="STR_PC_Missions_EOD">
-            <English>EOD</English>
-            <French>EOD</French>
+            <English>Combat Engineer</English>
+            <French>Ingénieur de combat</French>
         </Key>
         <Key ID="STR_PC_Missions_Grenadier">
             <English>Grenadier</English>
             <French>Grenadier</French>
         </Key>
         <Key ID="STR_PC_Missions_Heavy">
-            <English>Heavy soldier</English>
-            <French>Soldat lourd</French>
+            <English>Heavy Gunner</English>
+            <French>Mitrailleur lourd</French>
         </Key>
         <Key ID="STR_PC_Missions_Medic">
             <English>Medic</English>
@@ -26,16 +26,16 @@
             <French>Pilote</French>
         </Key>
         <Key ID="STR_PC_Missions_RTO">
-            <English>Radio Operator</English>
-            <French>Opérateur radio</French>
+            <English>Communications Technician</English>
+            <French>Technicien de communication</French>
         </Key>
         <Key ID="STR_PC_Missions_Soldat">
-            <English>Soldier</English>
-            <French>Soldat</French>
+            <English>Infantryman</English>
+            <French>Fantassin</French>
         </Key>
         <Key ID="STR_PC_Missions_TP">
-            <English>Marksman</English>
-            <French>Tireur d'élite</French>
+            <English>Precision Marksman</English>
+            <French>Tireur de précision</French>
         </Key>
         <Container name="loadoutsInfo">
             <Key ID="STR_PC_Missions_DC15A_Shiny">
@@ -69,6 +69,22 @@
             <Key ID="STR_PC_Missions_DC17_Trooper">
                 <English>DC-17 (Trooper)</English>
                 <French>DC-17 (Trooper)</French>
+            </Key>
+            <Key ID="STR_PC_Missions_MRBC_DC15A_Shiny">
+                <English>MRBC - DC-15A (Shiny)</English>
+                <French>MRBC - DC-15A (Shiny)</French>
+            </Key>
+            <Key ID="STR_PC_Missions_MRBC_DC15A_Trooper">
+                <English>MRBC - DC-15A (Trooper)</English>
+                <French>MRBC - DC-15A (Trooper)</French>
+            </Key>
+            <Key ID="STR_PC_Missions_MRBC_DC15S_Shiny">
+                <English>MRBC - DC-15S (Shiny)</English>
+                <French>MRBC - DC-15S (Shiny)</French>
+            </Key>
+            <Key ID="STR_PC_Missions_MRBC_DC15S_Trooper">
+                <English>MRBC - DC-15S (Trooper)</English>
+                <French>MRBC - DC-15S (Trooper)</French>
             </Key>
             <Key ID="STR_PC_Missions_Z6_Shiny">
                 <English>Z-6 (Shiny)</English>
