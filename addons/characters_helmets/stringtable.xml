@@ -1,6 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project name="16th_aux_phoenix (characters_helmets)">
-    <Package name="CfgVehicles_Customs"></Package>
+    <Package name="CfgVehicles_Customs">
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_36_P2_F">
+            <English>[16th] P2 Helmet (36)</English>
+            <French>[16th] Casque P2 (36)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_Alrhik_P2_F">
+            <English>[16th] P2 Helmet (Alrhik)</English>
+            <French>[16th] Casque P2 (Alrhik)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_Apo_P2_F">
+            <English>[16th] P2 Helmet (Apo)</English>
+            <French>[16th] Casque P2 (Apo)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_Enclide_P2_F">
+            <English>[16th] P2 Helmet (Enclide)</English>
+            <French>[16th] Casque P2 (Enclide)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_Ijaat_P2_F">
+            <English>[16th] P2 Helmet (Ijaat)</English>
+            <French>[16th] Casque P2 (Ijaat)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_Mirshko_P2_F">
+            <English>[16th] P2 Helmet (Mirshko)</English>
+            <French>[16th] Casque P2 (Mirshko)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_Saber_P2_F">
+            <English>[16th] P2 Helmet (Saber)</English>
+            <French>[16th] Casque P2 (Saber)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_Tango_P2_F">
+            <English>[16th] P2 Helmet (Tango)</English>
+            <French>[16th] Casque P2 (Tango)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_Welf_P2_Pilot_F">
+            <English>[16th] P2 Pilot Helmet (Welf)</English>
+            <French>[16th] Casque P2 Pilote (Welf)</French>
+        </Key>
+    </Package>
     <Package name="CfgVehicles_Regs">
         <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Regs_Shiny_P2_F">
             <English>[16th] Shiny P2 Helmet</English>
@@ -27,7 +64,44 @@
             <French>[16th] Casque P2 ARF Trooper</French>
         </Key>
     </Package>
-    <Package name="CfgWeapons_Customs"></Package>
+    <Package name="CfgWeapons_Customs">
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_36_P2">
+            <English>[16th] P2 Helmet (36)</English>
+            <French>[16th] Casque P2 (36)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_Alrhik_P2">
+            <English>[16th] P2 Helmet (Alrhik)</English>
+            <French>[16th] Casque P2 (Alrhik)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_Apo_P2">
+            <English>[16th] P2 Helmet (Apo)</English>
+            <French>[16th] Casque P2 (Apo)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_Enclide_P2">
+            <English>[16th] P2 Helmet (Enclide)</English>
+            <French>[16th] Casque P2 (Enclide)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_Ijaat_P2">
+            <English>[16th] P2 Helmet (Ijaat)</English>
+            <French>[16th] Casque P2 (Ijaat)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_Mirshko_P2">
+            <English>[16th] P2 Helmet (Mirshko)</English>
+            <French>[16th] Casque P2 (Mirshko)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_Saber_P2">
+            <English>[16th] P2 Helmet (Saber)</English>
+            <French>[16th] Casque P2 (Saber)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_Tango_P2">
+            <English>[16th] P2 Helmet (Tango)</English>
+            <French>[16th] Casque P2 (Tango)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Customs_Welf_P2_Pilot">
+            <English>[16th] P2 Pilot Helmet (Welf)</English>
+            <French>[16th] Casque P2 Pilote (Welf)</French>
+        </Key>
+    </Package>
     <Package name="CfgWeapons_Regs">
         <Key ID="STR_PC_Characters_Helmets_PC_Helmets_Regs_Shiny_P2">
             <English>[16th] Shiny P2 Helmet</English>

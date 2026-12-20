@@ -22,6 +22,8 @@ class CfgPatches {
             // Customs
                 #define CHARACTERS_TYPE Customs
                 //* Add the class names for custom vests here
+                QCVARF(Apo),
+                QCVARF(Ijaat),
                 #undef CHARACTERS_TYPE
         };
         weapons[] = {
@@ -38,6 +40,8 @@ class CfgPatches {
             // Customs
                 #define CHARACTERS_TYPE Customs
                 //* Add the class names for custom vests here
+                QCVAR(Apo),
+                QCVAR(Ijaat),
                 #undef CHARACTERS_TYPE
 
         };

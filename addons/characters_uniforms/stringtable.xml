@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project name="16th_aux_phoenix (characters_uniforms)">
+    <Package name="CfgWeapons_Customs">
+        <Key ID="STR_PC_Characters_Uniforms_PC_Uniforms_Customs_Apo">
+            <English>[16th] Uniform (Apo)</English>
+            <French>[16th] Uniforme (Apo)</French>
+        </Key>
+        <Key ID="STR_PC_Characters_Uniforms_PC_Uniforms_Customs_Ijaat">
+            <English>[16th] Uniform (Ijaat)</English>
+            <French>[16th] Uniforme (Ijaat)</French>
+        </Key>
+    </Package>
     <Package name="CfgWeapons_Regs">
         <Key ID="STR_PC_Characters_Uniforms_PC_Uniforms_Regs_Shiny">
             <English>[16th] Shiny Uniform</English>

@@ -22,6 +22,15 @@ class CfgPatches {
             // Customs
                 #define CHARACTERS_TYPE Customs
                 // template "QECVARF(1337,P2)"
+                QECVARF(36,P2),
+                QECVARF(Alrhik,P2),
+                QECVARF(Apo,P2),
+                QECVARF(Enclide,P2),
+                QECVARF(Ijaat,P2),
+                QECVARF(Mirshko,P2),
+                QECVARF(Saber,P2),
+                QECVARF(Tango,P2),
+                QECVARF(Welf,P2_Pilot),
                 #undef CHARACTERS_TYPE
         };
         weapons[] = {
@@ -38,6 +47,15 @@ class CfgPatches {
             // Customs
                 #define CHARACTERS_TYPE Customs
                 // template "QECVAR(1337,P2)"
+                QECVAR(36,P2),
+                QECVAR(Alrhik,P2),
+                QECVAR(Apo,P2),
+                QECVAR(Enclide,P2),
+                QECVAR(Ijaat,P2),
+                QECVAR(Mirshko,P2),
+                QECVAR(Saber,P2),
+                QECVAR(Tango,P2),
+                QECVAR(Welf,P2_Pilot),
                 #undef CHARACTERS_TYPE
         };
         VERSION_CONFIG;
