@@ -44,3 +44,8 @@ parameters = [
     "-noPause",
     "-noPauseAudio",
 ]
+
+[hemtt.paa]
+enabled = true # Default: true
+extensions = ["png", "tga"] # Always uses ["png", "tga"], additional extensions can be added here
+allow_argb8 = "allow" # Default: "ask", can also be "allow" or "deny"
