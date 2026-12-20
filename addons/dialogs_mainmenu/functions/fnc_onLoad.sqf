@@ -233,7 +233,7 @@ _display setVariable [QGVAR(showDropdown), _fnc_showDropdown];
 	_ctrl ctrlAddEventHandler ["MouseEnter", {(_this select 0) ctrlSetTextColor ARR_WHITE}];
 	_ctrl ctrlAddEventHandler ["MouseExit", {(_this select 0) ctrlSetTextColor ((_this select 0) getVariable QGVAR(linkColor))}];
 } forEach [
-	[6181, "https://discord.gg/QNSgQCd76q", ARR_DISCORD],
+	[6181, "https://discord.gg/2JvdQurjuA", ARR_DISCORD],
 	[6182, "https://phoenix-company.fr", ARR_MUTED]
 ];
 
@@ -250,4 +250,3 @@ if (uiNamespace getVariable [QGVAR(introPlayed), false]) then {
 		_display displayAddEventHandler [_x, {[_this select 0] call UIFUNC(introTick)}];
 	} forEach ["MouseMoving", "MouseHolding"];
 };
-

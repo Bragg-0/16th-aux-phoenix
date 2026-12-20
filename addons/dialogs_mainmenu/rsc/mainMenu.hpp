@@ -315,7 +315,7 @@ class RscDisplayMain : RscStandardDisplay {
                 BTN_FLAT(linkColor); \
             }
 
-        LINK_BUTTON(1,43,80,linkDiscord,CO_DISCORD,"https://discord.gg/QNSgQCd76q");
+        LINK_BUTTON(1,43,80,linkDiscord,CO_DISCORD,"https://discord.gg/2JvdQurjuA");
         LINK_BUTTON(2,129,80,linkSite,CO_MUTED,"https://phoenix-company.fr");
 
         // Options menu (opened by the OPTIONS button): one entry per vanilla options screen, hidden by default
