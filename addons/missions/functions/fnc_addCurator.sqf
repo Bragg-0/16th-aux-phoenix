@@ -24,11 +24,8 @@ if (!isServer) exitWith {
 };
 
 if (isNull _player) exitWith {
-    [{
-        !isNull _player && {isPlayer _player}
-    }, {
-        [_player] call FUNC(loadPlayer);
-    }] call CBA_fnc_waitUntilAndExecute;
+	WARNING("fnc_addCurator: no unit given");
+	false
 };
 
 // Création du module Zeus

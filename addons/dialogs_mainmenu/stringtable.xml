@@ -1,23 +1,153 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project name="16th_aux_phoenix (Dialogs - MainMenu)">
-    <Package name="rsc (checkPassword)">
-        <Key ID="STR_PC_Dialogs_MainMenu_header">
-            <English>Password Verification</English>
-            <French>Vérification du Mot de Passe</French>
+    <Package name="Main Menu">
+        <Key ID="STR_PC_Dialogs_MainMenu_arsenalAce">
+            <English>ACE ARSENAL</English>
+            <French>ARSENAL ACE</French>
         </Key>
-        <Key ID="STR_PC_Dialogs_MainMenu_info">
-            <English>Please enter the server password to continue.</English>
-            <French>Veuillez entrer le mot de passe du serveur pour continuer.</French>
+        <Key ID="STR_PC_Dialogs_MainMenu_arsenalVirtual">
+            <English>VIRTUAL ARSENAL</English>
+            <French>ARSENAL VIRTUEL</French>
         </Key>
-        <Key ID="STR_PC_Dialogs_MainMenu_password">
-            <English>The password can be found in the server rules on the website</English>
-            <French>Le mot de passe se trouve dans le réglement du serveur sur le site web</French>
+        <Key ID="STR_PC_Dialogs_MainMenu_deploy">
+            <English>DEPLOYMENT</English>
+            <French>DÉPLOIEMENT</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_deploySub">
+            <English>Choose your server</English>
+            <French>Choisissez votre serveur</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_join">
+            <English>JOIN</English>
+            <French>REJOINDRE</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_joinTooltip">
+            <English>Shortcut: %1 - Right click or Shift + %1: enter another password</English>
+            <French>Raccourci : %1 - Clic droit ou Maj + %1 : saisir un autre mot de passe</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_lastServer">
+            <English>LAST SERVER</English>
+            <French>DERNIER SERVEUR</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_linkDiscord">
+            <English>DISCORD</English>
+            <French>DISCORD</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_linkSite">
+            <English>WEBSITE</English>
+            <French>SITE</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_musicNext">
+            <English>Next track (N)</English>
+            <French>Morceau suivant (N)</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_musicPause">
+            <English>Pause music (M)</English>
+            <French>Mettre la musique en pause (M)</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_musicPlay">
+            <English>Play music (M)</English>
+            <French>Lancer la musique (M)</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_navArsenal">
+            <English>ARSENAL</English>
+            <French>ARSENAL</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_navEditor">
+            <English>EDITOR</English>
+            <French>ÉDITEUR</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_navMods">
+            <English>MODS</English>
+            <French>MODS</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_navOptions">
+            <English>OPTIONS</English>
+            <French>OPTIONS</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_navQuit">
+            <English>QUIT</English>
+            <French>QUITTER</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_navServers">
+            <English>SERVERS</English>
+            <French>SERVEURS</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_newsFallback">
+            <English>Announcements and the operations schedule are on the website and the Discord.</English>
+            <French>Annonces et planning des opérations sur le site et le Discord.</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_newsLabel">
+            <English>NEWS</English>
+            <French>ACTUALITÉS</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_optionsAudio">
+            <English>AUDIO</English>
+            <French>AUDIO</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_optionsControls">
+            <English>CONTROLS</English>
+            <French>CONTRÔLES</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_optionsGame">
+            <English>GAME</English>
+            <French>JEU</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_optionsVideo">
+            <English>VIDEO</English>
+            <French>VIDÉO</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_profileHint">
+            <English>PROFILE</English>
+            <French>PROFIL</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_tagline1">
+            <English>RISE FROM THE</English>
+            <French>RENAISSEZ DE VOS</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_tagline2">
+            <English>AND GET READY TO DEPLOY</English>
+            <French>ET PRÉPAREZ-VOUS AU DÉPLOIEMENT</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_taglineHighlight">
+            <English>ASHES</English>
+            <French>CENDRES</French>
         </Key>
     </Package>
-    <Package name="rsc (mainMenu)">
-        <Key ID="STR_PC_Dialogs_MainMenu_connect">
-            <English>Connect to Server</English>
-            <French>Se Connecter au serveur</French>
+    <Package name="Password">
+        <Key ID="STR_PC_Dialogs_MainMenu_passwordCancel">
+            <English>CANCEL</English>
+            <French>ANNULER</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_passwordConnect">
+            <English>CONNECT</English>
+            <French>SE CONNECTER</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_passwordLabel">
+            <English>Server password (in the server rules on the website)</English>
+            <French>Mot de passe du serveur (dans le règlement sur le site web)</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_passwordRemember">
+            <English>Remember the password</English>
+            <French>Se souvenir du mot de passe</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_passwordTag">
+            <English>SERVER CONNECTION</English>
+            <French>CONNEXION AU SERVEUR</French>
+        </Key>
+    </Package>
+    <Package name="Servers">
+        <Key ID="STR_PC_Dialogs_MainMenu_descMain">
+            <English>The company's missions and operations.</English>
+            <French>Missions et opérations de la compagnie.</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_nameMain">
+            <English>MAIN SERVER</English>
+            <French>SERVEUR PRINCIPAL</French>
+        </Key>
+        <Key ID="STR_PC_Dialogs_MainMenu_tagMain">
+            <English>PHOENIX COMPANY</English>
+            <French>PHOENIX COMPANY</French>
         </Key>
     </Package>
 </Project>

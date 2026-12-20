@@ -1,42 +1,63 @@
+// Every map shows the 16th main menu scene. Each map keeps its real parent class (second value), otherwise the
+// game reports "updating base class". Parents must be declared above their children.
+// After adding or removing map mods, fnc_exportWorlds lists the maps still missing here.
+#define MENU_CUTSCENES cutscenes[] = { QCVAR(intro1_VR) }
+#define WORLD_CUTSCENE(map,terrain) \
+    class map : terrain {           \
+        MENU_CUTSCENES;            \
+    }
+
 class CfgWorlds {
+    class CAWorld;
     initWorld = "VR";
     demoWorld = "VR";
-    class CAWorld;
-    WORLD_CUTSCENE(3AS_Orto_Plut);
-    WORLD_CUTSCENE(3AS_Sullust);
-    WORLD_CUTSCENE(3as_Tatooine);
-    WORLD_CUTSCENE(Altis);
-    WORLD_CUTSCENE(Blood_OPTRE);
-    WORLD_CUTSCENE(Enoch);
-    WORLD_CUTSCENE(Jabiim);
-    WORLD_CUTSCENE(Kamino);
-    WORLD_CUTSCENE(Malden);
-    WORLD_CUTSCENE(OPTRE_EridanusSecundus);
-    WORLD_CUTSCENE(OPTRE_Gridlock);
-    WORLD_CUTSCENE(OPTRE_Harvest);
-    WORLD_CUTSCENE(OPTRE_Kholo);
-    WORLD_CUTSCENE(OPTRE_Madrigal);
-    WORLD_CUTSCENE(OPTRE_Phobos);
-    WORLD_CUTSCENE(OPTRE_Roost);
-    WORLD_CUTSCENE(OPTRE_Sandstorm);
-    WORLD_CUTSCENE(OPTRE_iberius);
-    WORLD_CUTSCENE(Rugosa);
-    WORLD_CUTSCENE(Space2);
-    WORLD_CUTSCENE(Stratis);
-    WORLD_CUTSCENE(TKE_Ext_Europa);
-    WORLD_CUTSCENE(TKE_Ext_Ganymede);
-    WORLD_CUTSCENE(Tanoa);
-    WORLD_CUTSCENE(VR);
-    WORLD_CUTSCENE(egl_gliese);
-    WORLD_CUTSCENE(egl_gliese581xeast);
-    WORLD_CUTSCENE(egl_gliese581xnorth);
-    WORLD_CUTSCENE(egl_gliese581xsouth);
-    WORLD_CUTSCENE(egl_lv426);
-    WORLD_CUTSCENE(egl_miranda);
-    WORLD_CUTSCENE(jns_Ritov);
-    WORLD_CUTSCENE(lsb_terrain_endor);
-    WORLD_CUTSCENE(lsb_terrain_geonosis);
-    WORLD_CUTSCENE(lsb_terrain_geonosis2);
-    WORLD_CUTSCENE(lsb_terrain_mimban);
-    WORLD_CUTSCENE(lsb_terrain_scarif);
+
+    // Arma 3
+    WORLD_CUTSCENE(VR,CAWorld);
+    WORLD_CUTSCENE(Stratis,CAWorld);
+    WORLD_CUTSCENE(Altis,CAWorld);
+    WORLD_CUTSCENE(Tanoa,CAWorld);
+    WORLD_CUTSCENE(Malden,CAWorld);
+    WORLD_CUTSCENE(Enoch,CAWorld);
+
+    // 3AS
+    WORLD_CUTSCENE(3as_Tatooine,Stratis);
+    WORLD_CUTSCENE(3AS_Sullust,Altis);
+    WORLD_CUTSCENE(Kamino,CAWorld);
+    WORLD_CUTSCENE(3AS_Orto_Plut,CAWorld);
+    WORLD_CUTSCENE(Space2,CAWorld);
+
+    // Operation TREBUCHET
+    WORLD_CUTSCENE(OPTRE_Gridlock,Stratis);
+    WORLD_CUTSCENE(OPTRE_Harvest,CAWorld);
+    WORLD_CUTSCENE(OPTRE_iberius,Stratis);
+    WORLD_CUTSCENE(OPTRE_Kholo,CAWorld);
+    WORLD_CUTSCENE(OPTRE_Madrigal,CAWorld);
+    WORLD_CUTSCENE(OPTRE_Roost,CAWorld);
+    WORLD_CUTSCENE(OPTRE_Sandstorm,Stratis);
+    WORLD_CUTSCENE(OPTRE_Phobos,Altis);
+    WORLD_CUTSCENE(Blood_OPTRE,CAWorld);
+    WORLD_CUTSCENE(OPTRE_EridanusSecundus,Stratis);
+
+    // Legion Studios
+    WORLD_CUTSCENE(lsb_terrain_geonosis2,CAWorld);
+    WORLD_CUTSCENE(lsb_terrain_geonosis,CAWorld);
+    WORLD_CUTSCENE(lsb_terrain_endor,CAWorld);
+    WORLD_CUTSCENE(lsb_terrain_mimban,CAWorld);
+    WORLD_CUTSCENE(lsb_terrain_scarif,CAWorld);
+    WORLD_CUTSCENE(Jabiim,CAWorld);
+
+    // Gliese 581x, Miranda, LV-426
+    WORLD_CUTSCENE(egl_gliese,CAWorld);
+    WORLD_CUTSCENE(egl_gliese581xeast,CAWorld);
+    WORLD_CUTSCENE(egl_gliese581xnorth,CAWorld);
+    WORLD_CUTSCENE(egl_gliese581xsouth,CAWorld);
+    WORLD_CUTSCENE(egl_lv426,CAWorld);
+    WORLD_CUTSCENE(egl_miranda,CAWorld);
+
+    // Other maps
+    WORLD_CUTSCENE(jns_Ritov,CAWorld);
+    WORLD_CUTSCENE(Rugosa,CAWorld);
+    WORLD_CUTSCENE(TKE_Ext_Europa,CAWorld);
+    WORLD_CUTSCENE(TKE_Ext_Ganymede,CAWorld);
 };

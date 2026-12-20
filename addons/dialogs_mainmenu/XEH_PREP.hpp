@@ -1,0 +1,13 @@
+PREP(exportWorlds);
+PREP(initScene);
+PREP(introTick);
+PREP(menuMusic);
+PREP(musicMarquee);
+PREP(onLoad);
+PREP(onLoadPassword);
+PREP(onUnloadPassword);
+PREP(openVanilla);
+PREP(playIntro);
+PREP(sceneCamera);
+PREP(selectServer);
+PREP(setHover);
